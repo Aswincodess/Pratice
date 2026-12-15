@@ -1,0 +1,6 @@
+@EFDEMO_HostAddress = http://localhost:5111
+
+GET {{EFDEMO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
